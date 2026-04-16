@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Мир Игрушек — Главная</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="wrapper">
+        <!-- ЛОГОТИП и ШАПКА -->
+        <header class="header">
+            <div class="logo">
+                <img src="https://placehold.co/50x50/FFB6C1/FFF?text=Toy" alt="Логотип Мир Игрушек" width="50" height="50">
+                <span class="logo-text">Мир Игрушек</span>
+            </div>
+            <div class="user-info" id="userInfo">
+                <!-- Заполняется через JS -->
+            </div>
+        </header>
+
+        <!-- Основной контейнер: ВЕРТИКАЛЬНОЕ МЕНЮ + Контент -->
+        <div class="main-layout">
+            <!-- ВЕРТИКАЛЬНОЕ МЕНЮ -->
+            <nav class="vertical-menu" id="verticalMenu">
+                <ul>
+                    <li><a href="index.html" class="active">🏠 Главная</a></li>
+                    <li><a href="register.html">📝 Регистрация</a></li>
+                    <li><a href="login.html">🔑 Авторизация</a></li>
+                    <li><a href="orders.html">🛒 Мои заявки</a></li>
+                    <li><a href="#" id="logoutBtn" style="display: none;">🚪 Выход</a></li>
+                </ul>
+            </nav>
+
+            <!-- Основной контент страницы -->
+            <main class="content">
+                <h1>Добро пожаловать в «Мир Игрушек»!</h1>
+                <div class="welcome-text">
+                    <p>Мы рады приветствовать вас в нашем магазине игрушек. Здесь вы найдёте всё для радости ваших детей: от плюшевых мишек до развивающих конструкторов.</p>
+                    <p>Чтобы оформить заказ на доставку или услугу, пожалуйста, <a href="login.html">авторизуйтесь</a> или <a href="register.html">зарегистрируйтесь</a>.</p>
+                </div>
+                <div class="featured-toys">
+                    <h2>Популярные игрушки</h2>
+                    <div class="toy-grid">
+                        <div class="toy-card">
+                            <img src="https://placehold.co/150x150/87CEEB/FFF?text=Teddy" alt="Мишка">
+                            <p>Плюшевый мишка</p>
+                        </div>
+                        <div class="toy-card">
+                            <img src="https://placehold.co/150x150/98FB98/333?text=Lego" alt="Конструктор">
+                            <p>Конструктор</p>
+                        </div>
+                        <div class="toy-card">
+                            <img src="https://placehold.co/150x150/DDA0DD/FFF?text=Doll" alt="Кукла">
+                            <p>Кукла</p>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+
+        <!-- ПОДВАЛ -->
+        <footer class="footer">
+            <p>© 2026 Мир Игрушек. Индивидуальное задание по практике.</p>
+            <p>Телефон: 8 (800) 123-45-67 | Email: info@toyworld.ru</p>
+        </footer>
+    </div>
+    <script src="js/app.js"></script>
+</body>
+</html>

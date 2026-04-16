@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вход — Мир Игрушек</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="wrapper">
+        <header class="header">
+            <div class="logo">
+                <img src="https://placehold.co/50x50/FFB6C1/FFF?text=Toy" alt="Логотип" width="50" height="50">
+                <span class="logo-text">Мир Игрушек</span>
+            </div>
+            <div class="user-info" id="userInfo"></div>
+        </header>
+
+        <div class="main-layout">
+            <nav class="vertical-menu" id="verticalMenu">
+                <ul>
+                    <li><a href="index.html">🏠 Главная</a></li>
+                    <li><a href="register.html">📝 Регистрация</a></li>
+                    <li><a href="login.html" class="active">🔑 Авторизация</a></li>
+                    <li><a href="orders.html">🛒 Мои заявки</a></li>
+                    <li><a href="#" id="logoutBtn" style="display: none;">🚪 Выход</a></li>
+                </ul>
+            </nav>
+
+            <main class="content">
+                <h1>Вход в личный кабинет</h1>
+                
+                <form id="loginForm" class="auth-form">
+                    <div class="form-group">
+                        <label for="login">Логин</label>
+                        <input type="text" id="login" name="login" required placeholder="Ваш логин">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Пароль</label>
+                        <input type="password" id="password" name="password" required placeholder="Ваш пароль">
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">Войти</button>
+                    </div>
+                    <div class="message error" id="loginMessage"></div>
+                </form>
+                <p>Нет аккаунта? <a href="register.html">Зарегистрируйтесь</a></p>
+            </main>
+        </div>
+
+        <footer class="footer">
+            <p>© 2026 Мир Игрушек. Индивидуальное задание по практике.</p>
+        </footer>
+    </div>
+    <script src="js/app.js"></script>
+</body>
+</html>

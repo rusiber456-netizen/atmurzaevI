@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мои заявки — Мир Игрушек</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="wrapper">
+        <header class="header">
+            <div class="logo">
+                <img src="https://placehold.co/50x50/FFB6C1/FFF?text=Toy" alt="Логотип" width="50" height="50">
+                <span class="logo-text">Мир Игрушек</span>
+            </div>
+            <div class="user-info" id="userInfo"></div>
+        </header>
+
+        <div class="main-layout">
+            <nav class="vertical-menu" id="verticalMenu">
+                <ul>
+                    <li><a href="index.html">🏠 Главная</a></li>
+                    <li><a href="register.html">📝 Регистрация</a></li>
+                    <li><a href="login.html">🔑 Авторизация</a></li>
+                    <li><a href="orders.html" class="active">🛒 Мои заявки</a></li>
+                    <li><a href="#" id="logoutBtn" style="display: none;">🚪 Выход</a></li>
+                </ul>
+            </nav>
+
+            <main class="content">
+                <h1>Мои заявки</h1>
+                
+                <!-- Блок для авторизованного пользователя -->
+                <div id="authContent" style="display: none;">
+                    <!-- История заявок -->
+                    <section class="orders-history">
+                        <h2>История заявок</h2>
+                        <div id="ordersList">
+                            <!-- Динамическое заполнение -->
+                            <p>У вас пока нет заявок.</p>
+                        </div>
+                    </section>
+
+                    <!-- Форма создания новой заявки -->
+                    <section class="new-order">
+                        <h2>Новая заявка</h2>
+                        <form id="orderForm" class="order-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="address">Адрес доставки *</label>
+                                    <input type="text" id="address" required placeholder="г. Москва, ул. Примерная, д. 1">
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="contactPhone">Контактный телефон *</label>
+                                    <input type="tel" id="contactPhone" required placeholder="+7 (___) ___-__-__">
+                                </div>
+                            </div>
+
+                            <div class="form-row two-cols">
+                                <div class="form-group">
+                                    <label for="desiredDate">Желаемая дата *</label>
+                                    <input type="date" id="desiredDate" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="desiredTime">Желаемое время *</label>
+                                    <input type="time" id="desiredTime" required>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="serviceType">Вид услуги *</label>
+                                    <select id="serviceType" required>
+                                        <option value="">-- Выберите услугу --</option>
+                                        <option value="delivery">Доставка игрушек</option>
+                                        <option value="wrapping">Подарочная упаковка</option>
+                                        <option value="assembly">Сборка конструктора</option>
+                                        <option value="consultation">Консультация по выбору</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Тип оплаты *</label>
+                                    <div class="radio-group">
+                                        <label><input type="radio" name="paymentType" value="cash" checked> Наличные</label>
+                                        <label><input type="radio" name="paymentType" value="card"> Банковская карта</label>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="form-actions">
+                                <button type="submit" class="btn btn-primary">Оставить заявку</button>
+                                <button type="reset" class="btn btn-secondary">Очистить</button>
+                            </div>
+                            <div class="message" id="orderMessage"></div>
+                        </form>
+                    </section>
+                </div>
+
+                <!-- Блок для гостя -->
+                <div id="guestContent">
+                    <p>Для просмотра и создания заявок необходимо <a href="login.html">авторизоваться</a>.</p>
+                </div>
+            </main>
+        </div>
+
+        <footer class="footer">
+            <p>© 2026 Мир Игрушек. Индивидуальное задание по практике.</p>
+        </footer>
+    </div>
+    <script src="js/app.js"></script>
+</body>
+</html>

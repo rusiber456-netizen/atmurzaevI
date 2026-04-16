@@ -1,0 +1,371 @@
+/* === БАЗОВЫЕ НАСТРОЙКИ И ЕДИНООБРАЗИЕ === */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f9f9f9;
+}
+
+.wrapper {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* === ЛОГОТИП И ШАПКА (единая высота элементов) === */
+.header {
+    background: linear-gradient(135deg, #FFB6C1, #FF69B4);
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo img {
+    border-radius: 10px;
+}
+
+.logo-text {
+    font-size: 24px;
+    font-weight: bold;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+}
+
+.user-info {
+    font-size: 16px;
+    background: rgba(255,255,255,0.2);
+    padding: 8px 15px;
+    border-radius: 20px;
+}
+
+/* === ОСНОВНОЙ МАКЕТ: ВЕРТИКАЛЬНОЕ МЕНЮ + КОНТЕНТ === */
+.main-layout {
+    display: flex;
+    flex: 1;
+}
+
+/* Вертикальное меню */
+.vertical-menu {
+    width: 250px;
+    background-color: #fff;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.05);
+    padding: 20px 0;
+}
+
+.vertical-menu ul {
+    list-style: none;
+}
+
+.vertical-menu li {
+    margin: 5px 0;
+}
+
+.vertical-menu a {
+    display: block;
+    padding: 12px 25px;
+    color: #333;
+    text-decoration: none;
+    font-size: 16px;
+    border-left: 4px solid transparent;
+    transition: all 0.3s ease;
+    /* Единая высота навигационных кнопок */
+    height: 50px;
+    line-height: 26px;
+}
+
+.vertical-menu a:hover {
+    background-color: #FFF0F5;
+    border-left-color: #FF69B4;
+}
+
+.vertical-menu a.active {
+    background-color: #FFE4E1;
+    border-left-color: #FF1493;
+    font-weight: 600;
+    color: #C71585;
+}
+
+/* Контентная область */
+.content {
+    flex: 1;
+    padding: 30px;
+    background-color: #fff;
+}
+
+/* === ОФОРМЛЕНИЕ ЗАГОЛОВКОВ === */
+h1 {
+    color: #C71585;
+    margin-bottom: 25px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #FFB6C1;
+    font-size: 28px;
+}
+
+h2 {
+    color: #FF1493;
+    margin: 25px 0 15px;
+    font-size: 22px;
+}
+
+/* === ОФОРМЛЕНИЕ ФОРМ (единый стиль полей и кнопок) === */
+.auth-form, .order-form {
+    max-width: 500px;
+    background: #fafafa;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #555;
+    font-size: 14px;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 15px;
+    transition: border 0.3s;
+    /* Единый размер элементов ввода */
+    height: 46px;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #FF69B4;
+    box-shadow: 0 0 0 3px rgba(255,105,180,0.1);
+}
+
+.radio-group {
+    display: flex;
+    gap: 25px;
+    padding: 10px 0;
+}
+
+.radio-group label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: normal;
+    cursor: pointer;
+}
+
+.radio-group input[type="radio"] {
+    width: auto;
+    height: auto;
+}
+
+/* Единый стиль кнопок (одинаковая высота) */
+.btn {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s;
+    height: 46px; /* Единая высота */
+    margin-right: 10px;
+}
+
+.btn-primary {
+    background-color: #FF69B4;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #FF1493;
+}
+
+.btn-secondary {
+    background-color: #ddd;
+    color: #333;
+}
+
+.btn-secondary:hover {
+    background-color: #ccc;
+}
+
+/* Сообщения об ошибках */
+.message {
+    margin-top: 15px;
+    padding: 10px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.error {
+    color: #dc3545;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.message.error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+.message.success {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+/* === ОФОРМЛЕНИЕ ССЫЛОК === */
+a {
+    color: #FF69B4;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* === КАРТОЧКИ ТОВАРОВ (единые размеры изображений) === */
+.toy-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.toy-card {
+    text-align: center;
+    padding: 15px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.toy-card img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    /* Единый размер изображений */
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+}
+
+/* === СПИСОК ЗАЯВОК === */
+.orders-list-item {
+    background: #f4f4f4;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border-left: 4px solid #FF69B4;
+}
+
+.orders-list-item p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+/* === ПОДВАЛ === */
+.footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    margin-top: auto;
+    font-size: 14px;
+}
+
+.footer p {
+    margin: 5px 0;
+}
+
+/* === АДАПТИВНОСТЬ ДЛЯ МОБИЛЬНЫХ УСТРОЙСТВ === */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+
+    .logo {
+        justify-content: center;
+    }
+
+    .main-layout {
+        flex-direction: column;
+    }
+
+    .vertical-menu {
+        width: 100%;
+        padding: 10px 0;
+    }
+
+    .vertical-menu ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 5px;
+    }
+
+    .vertical-menu li {
+        margin: 0;
+    }
+
+    .vertical-menu a {
+        padding: 10px 15px;
+        height: auto;
+        border-left: none;
+        border-bottom: 3px solid transparent;
+    }
+
+    .vertical-menu a.active {
+        border-left: none;
+        border-bottom-color: #FF1493;
+        background-color: transparent;
+    }
+
+    .content {
+        padding: 20px 15px;
+    }
+
+    .auth-form, .order-form {
+        padding: 15px;
+    }
+
+    .form-row.two-cols {
+        flex-direction: column;
+        gap: 0;
+    }
+}
+
+@media (min-width: 769px) {
+    .form-row.two-cols {
+        display: flex;
+        gap: 20px;
+    }
+    .form-row.two-cols .form-group {
+        flex: 1;
+    }
+}
